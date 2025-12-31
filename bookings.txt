@@ -1,0 +1,6 @@
+Customer: sub
+House No: 455
+Floor No: 3
+Location: kqlopul
+Rent: 45k
+------------------------
